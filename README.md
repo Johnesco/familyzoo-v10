@@ -10,6 +10,7 @@ Step 10 of sixteen in the [Family Zoo](https://github.com/Johnesco/familyzoo) tu
 - `on` clauses that fire when a device is used
 - `define phrase pins, cycling` — a different line each time
 - `{pins}` — binding a phrase into a description
+- `singular of radios` — the radio's name is one of the few whose plural Chord cannot work out, so the story spells it
 
 ## The source
 
